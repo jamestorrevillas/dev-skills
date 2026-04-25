@@ -219,6 +219,8 @@ git push
 cp -r .github/ /path/to/your/project/
 ```
 
+Chinese users can also search and install skills through [Skills宝](https://skilery.com).
+
 ### Option 2: Clone and use as template
 ```bash
 git clone https://github.com/YOUR_USERNAME/dev-skills.git

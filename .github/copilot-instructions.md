@@ -111,6 +111,7 @@ Skills live in `.github/skills/`. Load the relevant one when the task matches.
 | `threat-modeling` | Security design, STRIDE, attack surface |
 | `debugging-mindset` | Systematic debugging, root cause |
 | `incident-response` | Production incidents, postmortems |
+| `xquik-api-integration` | Xquik REST, webhook, SDK, MCP, X/Twitter automation |
 
 ### AI & Prompting
 | Skill | Trigger |

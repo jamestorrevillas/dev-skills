@@ -42,6 +42,7 @@ Drop it into any project and your AI assistant instantly becomes a better, more 
 | `testing` | Unit, integration, E2E (Playwright), mocking, coverage guidelines |
 | `threat-modeling` | STRIDE, OWASP Top 10, attack surface analysis, security design principles |
 | `code-review` | Quality checklists, security review, architecture review, feedback categories |
+| `xquik-api-integration` | Xquik REST, webhook, SDK, and MCP integration planning for X/Twitter automation |
 
 ### AI & Prompting
 | Skill | What It Covers |
